@@ -1,0 +1,36 @@
+# Environment files (contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Database backups (can be large)
+database_backup*.sql
+*.sql
+
+# Keep init-db folder but not its contents specifically
+# init-db/ files are committed for deployment
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/

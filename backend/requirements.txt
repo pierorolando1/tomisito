@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+cryptography
+pydantic-settings
+pydantic[email]
+python-multipart
+faker
+requests
